@@ -1,0 +1,186 @@
+m255
+K4
+z2
+Z0 !s99 nomlopt
+R0
+R0
+R0
+R0
+R0
+!s11f vlog 2021.1 2021.01, Jan 19 2021
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 dC:/questasim64_2021.1/examples
+T_opt
+!s110 1709076199
+V2gX_]a@n@nVV2jNTDMC8R3
+04 6 4 work DSB_TB fast 0
+=3-9c5a446b5ec6-65de6ee7-176-5254
+Z2 !s124 OEM100
+Z3 o-quiet -auto_acc_if_foreign -work work +acc
+Z4 tCvgOpt 0
+n@_opt
+Z5 OL;O;2021.1;73
+R1
+T_opt1
+!s110 1709077508
+VF`:YW`O5mlQnnKXJT[J:E2
+Z6 04 6 4 work DSP_TB fast 0
+=1-9c5a446b5ec6-65de7403-3e6-5038
+R2
+R3
+R4
+n@_opt1
+R5
+R1
+T_opt2
+!s110 1709151673
+Vd]>:QOTM<G<No@hdYJW@E1
+R6
+=1-9c5a446b5ec6-65df95b9-173-5640
+R2
+R3
+R4
+n@_opt2
+R5
+vDSB_TB
+!s110 1709076985
+!i10b 1
+!s100 m?:3<E`7V7U4>9@S5d:1k2
+Ii1RQf0PgDcSkaH@;Ai6D[2
+Z7 dD:/Digital design/DSP
+w1709075860
+Z8 8DSP_TB.v
+Z9 FDSP_TB.v
+!i122 9
+L0 1 78
+Z10 VDg1SIo80bB@j0V0VzS_@n1
+Z11 OL;L;2021.1;73
+r1
+!s85 0
+31
+!s108 1709076985.000000
+Z12 !s107 DSP_TB.v|sel_reg.v|REG_MUX.v|DSP48A1.v|DSP48A1_gold.v|
+Z13 !s90 -reportprogress|300|DSP48A1_gold.v|DSP48A1.v|REG_MUX.v|sel_reg.v|DSP_TB.v|
+!i113 0
+Z14 o-L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R4
+n@d@s@b_@t@b
+vDSP48A1
+Z15 !s110 1709151666
+!i10b 1
+!s100 Dl6Gm0g:cF<PBOJD^YI`g1
+IO<Yl4hhN><dXoBLLWAWaa1
+R7
+w1709146844
+8DSP48A1.v
+FDSP48A1.v
+!i122 15
+L0 1 101
+R10
+R11
+r1
+!s85 0
+31
+Z16 !s108 1709151666.000000
+R12
+R13
+!i113 0
+R14
+R4
+n@d@s@p48@a1
+vDSP48A1_gold
+R15
+!i10b 1
+!s100 1dikN7Pl_KQ^TZSYza6gS1
+I:efl5YR_MZcHinzDn]UWX0
+R7
+w1709151265
+8DSP48A1_gold.v
+FDSP48A1_gold.v
+!i122 15
+L0 1 130
+R10
+R11
+r1
+!s85 0
+31
+R16
+R12
+R13
+!i113 0
+R14
+R4
+n@d@s@p48@a1_gold
+vDSP_TB
+R15
+!i10b 1
+!s100 T=4ZNdJ_^I=Q>=PA^7En:2
+I^e7Q7ScK_e@D<5O3h?AXM1
+R7
+w1709151656
+R8
+R9
+!i122 15
+L0 1 109
+R10
+R11
+r1
+!s85 0
+31
+R16
+R12
+R13
+!i113 0
+R14
+R4
+n@d@s@p_@t@b
+vREG_MUX
+R15
+!i10b 1
+!s100 bTMhV<PPWET54PlaCbIfY3
+I6YIYdCcA?=Xb3MV;H0RGf2
+R7
+w1709151268
+8REG_MUX.v
+FREG_MUX.v
+!i122 15
+L0 1 40
+R10
+R11
+r1
+!s85 0
+31
+R16
+R12
+R13
+!i113 0
+R14
+R4
+n@r@e@g_@m@u@x
+vsel_reg
+R15
+!i10b 1
+!s100 M2ASBPZm;iN8JORKJJEYQ3
+IX]dT>S2Y9T3oUUcER7^EX2
+R7
+w1709151270
+8sel_reg.v
+Fsel_reg.v
+!i122 15
+L0 1 27
+R10
+R11
+r1
+!s85 0
+31
+R16
+R12
+R13
+!i113 0
+R14
+R4

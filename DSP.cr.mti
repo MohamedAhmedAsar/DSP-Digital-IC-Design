@@ -1,0 +1,15 @@
+{D:/Digital design/DSP/REG_MUX.v} {1 {vlog -work work -vopt -stats=none {D:/Digital design/DSP/REG_MUX.v}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module REG_MUX
+
+Top level modules:
+	REG_MUX
+
+} {} {}} {D:/Digital design/DSP/sel_reg.v} {1 {vlog -work work -vopt -stats=none {D:/Digital design/DSP/sel_reg.v}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module sel_reg
+
+Top level modules:
+	sel_reg
+
+} {} {}}
